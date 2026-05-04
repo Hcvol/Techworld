@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج - TechWorld</title>
+    <link rel="stylesheet" href="style.css">
+   
+    
+</head>
+<body class="dark-theme">
+        <header id="main-header">
+           <div class="container">
+            <div class="logo"><h1>Tech<span>World</span></h1></div>
+              <nav>
+                  <ul>
+               
+                    <li><a href="index.html">الرئيسية</a></li>
+                         <li><a href="laptops.html">لابتوبات</a></li>
+                        <li><a href="desktops.html">اجهزه مكتبية</a></li>
+                      <li><a href="accessories.html">اكسسوارات</a></li>
+                </ul>
+            </nav>
+               <div class="header-actions">
+                     <button id="theme-toggle" title="تبديل الثيم">
+                    <span class="icon-sun">☀️</span>
+     
+                    <span class="icon-moon">🌙</span>
+                   </button>
+                <a href="cart.html" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+                   <a href="login.html" class="btn-login">دخول</a>
+               </div>
+        </div>
+           </header>
+
+    <main class="container product-page">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+            
+            <div class="gallery-container">
+                     <div class="main-img-box">
+        
+                        <img id="detail-img" src="" alt="Product" style="width: 100%; max-height: 450px; object-fit: contain;">
+           
+                    </div>
+                    <div class="thumbnails">
+                    <img src="" class="thumb" onclick="changeImg(this.src)">
+             
+                    <img src="" class="thumb" onclick="changeImg(this.src)">
+                      <img src="" class="thumb" onclick="changeImg(this.src)">
+                </div>
+            </div>
+
+            
+            <div class="info-container">
+                <div class="availability"><span class="status-dot"></span> متاح في المخزن</div>
+            
+                <h1 id="detail-title" style="font-size: 38px; color: white; margin-bottom: 15px;">اسم المنتج</h1>
+                   <p id="detail-price" style="font-size: 32px; color: var(--accent-neon); font-weight: 900; margin-bottom: 30px;">0 ج.م</p>
+                  
+                <button id="add-to-cart-detail" class="btn btn-primary" style="width: 100%; padding: 20px; font-size: 20px; margin-bottom: 40px;">أضف للسلة الآن</button>
+
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                          <button class="tab-btn active" onclick="openTab(event, 'desc')">الوصف</button>
+                           <button class="tab-btn" onclick="openTab(event, 'specs')">المواصفات</button>
+                        <button class="tab-btn" onclick="openTab(event, 'compat')">التوافق</button>
+                    </div>
+                    <div id="desc" class="tab-content active">
+                        هذا المنتج يعتبر من  أقوى الإصدارات    صمم  لتقديم تجربة أداء   مع جودة تصنيع  
+                    </div>
+                    <div id="specs" class="tab-content">
+                        <p id="detail-specs-full"></p>
+                    </div>
+                    <div id="compat" class="tab-content">
+                          أنظمة التشغيل  (Windows 11, macOS, Linux) ويتوافق مع  توصيل USB-C و Thunderbolt 4.
+                    </div>
+                     </div>
+                </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+   
+</body>
+</html>
+س
